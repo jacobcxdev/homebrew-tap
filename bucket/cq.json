@@ -1,16 +1,16 @@
 {
-  "version": "0.57.5",
+  "version": "0.57.6",
   "description": "CLI tool to check AI provider quota usage",
   "homepage": "https://github.com/jacobcxdev/cq",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jacobcxdev/cq/releases/download/v0.57.5/cq_0.57.5_windows_amd64.zip",
-      "hash": "7ba47603a57ae81dbbd57152dec2879970e97554eba0258db6f487dbd7959d09"
+      "url": "https://github.com/jacobcxdev/cq/releases/download/v0.57.6/cq_0.57.6_windows_amd64.zip",
+      "hash": "9e1f6d963adf3ae2330d57caef5b8c3d2e61a54c05e196d977b78fcb0c9f23f9"
     },
     "arm64": {
-      "url": "https://github.com/jacobcxdev/cq/releases/download/v0.57.5/cq_0.57.5_windows_arm64.zip",
-      "hash": "1da551c1262f7166b9828bef8b3dae851859439da77f164fe6b5c8fbcf789764"
+      "url": "https://github.com/jacobcxdev/cq/releases/download/v0.57.6/cq_0.57.6_windows_arm64.zip",
+      "hash": "c135d9ee6aa9532c04b0525aa2ad0e4751e33ff17025e63532012a2f0ba895b3"
     }
   },
   "bin": "cq.exe"
