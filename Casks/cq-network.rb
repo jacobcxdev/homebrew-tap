@@ -1,9 +1,9 @@
 cask "cq-network" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.58.21"
-  sha256 arm:   "294c87755b2b0fbf1d0059da6886ac964c3552d78f564192bb31cc271e5ed020",
-         intel: "b3a1fb0b11b198d718c663f8067bf1bf45c29dcdea026d48414e79364bb5a45b"
+  version "0.58.22"
+  sha256 arm:   "68d76609958b4be587d2429f7adb8bd34054fcee8e8fd6cf63291223bec48884",
+         intel: "023522fb434be8bad3ea4798e779906b31d9b509a7ce38ee172eb5f7ededb8a1"
 
   url "https://github.com/jacobcxdev/cq/releases/download/v#{version}/cq_#{version}_darwin_#{arch}_bundle.tar.gz"
   name "CQ Network"
